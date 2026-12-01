@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Equazioni complesse</title>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=IBM+Plex+Sans:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+</head>
+<body>
+<nav class="nav"><div class="wrap">
+<a href="../../">← Tutti i materiali</a><a href="#richiami">Richiami</a><a href="#es1">Es. 1</a><a href="#es2">Es. 2</a><a href="#es3">Es. 3</a><a href="#es4">Es. 4</a><a href="#es5">Es. 5</a><a href="../../materiali/equazioni-complesse.pdf">PDF</a>
+</div></nav>
+
+<section class="band" id="top"><div class="wrap">
+<h1>Equazioni nei numeri complessi</h1>
+<p class="lede">Cinque equazioni di difficoltà crescente, risolte passo per passo. Alla fine di ognuna le soluzioni compaiono nel piano di Gauss.</p>
+<div class="toc">
+<a href="#es1"><b>1. <span class="m">z^2+2z+5=0</span></b><span>formula risolutiva con Δ &lt; 0, soluzioni coniugate</span></a>
+<a href="#es2"><b>2. <span class="m">z^2=\bar z</span></b><span>coniugato, sistema in x e y, discussione per casi</span></a>
+<a href="#es3"><b>3. <span class="m">z^3=8i</span></b><span>forma esponenziale, radici n-esime, poligono regolare</span></a>
+<a href="#es4"><b>4. <span class="m">z^2-(3+2i)z+5+5i=0</span></b><span>coefficienti complessi, radice quadrata in forma algebrica</span></a>
+<a href="#es5"><b>5. <span class="m">z^4-2z^2+4=0</span></b><span>sostituzione, radici di numeri complessi, quattro soluzioni</span></a>
+</div>
+</div></section>
+
+<section class="band" id="richiami"><div class="wrap">
+<h2>Richiami</h2>
+<div class="cols">
+<div class="box"><h3>Forme di un numero complesso</h3>
+<div class="M">z=x+iy=\rho(\cos\theta+i\sin\theta)=\rho\,e^{i\theta}</div>
+<p><span class="m">\rho=|z|=\sqrt{x^2+y^2}</span>, <span class="m">\cos\theta=\frac x\rho</span>, <span class="m">\sin\theta=\frac y\rho</span>; l'argomento è definito a meno di multipli di <span class="m">2\pi</span>. Coniugato: <span class="m">\bar z=x-iy=\rho\,e^{-i\theta}</span>, con <span class="m">z\bar z=|z|^2</span>.</p></div>
+<div class="box"><h3>Prodotto e potenze (De Moivre)</h3>
+<div class="M">\rho_1e^{i\theta_1}\cdot\rho_2e^{i\theta_2}=\rho_1\rho_2\,e^{i(\theta_1+\theta_2)},\qquad\big(\rho e^{i\theta}\big)^n=\rho^n e^{in\theta}</div>
+<p>Due complessi sono uguali se hanno uguali parte reale e immaginaria; in forma esponenziale, se hanno lo stesso modulo e argomenti che differiscono per un multiplo di <span class="m">2\pi</span>.</p></div>
+</div>
+<div class="cols" style="margin-top:20px">
+<div class="box"><h3>Radici n-esime</h3><p>Se <span class="m">w=r\,e^{i\varphi}\ne0</span>, l'equazione <span class="m">z^n=w</span> ha esattamente <span class="m">n</span> soluzioni distinte:</p>
+<div class="M">z_k=\sqrt[n]r\,e^{i\frac{\varphi+2k\pi}{n}},\qquad k=0,1,\dots,n-1</div>
+<p>Stanno sulla circonferenza di raggio <span class="m">\sqrt[n]r</span> e sono i vertici di un <span class="m">n</span>-agono regolare.</p></div>
+<div class="box"><h3>Secondo grado e teorema fondamentale</h3><p><span class="m">az^2+bz+c=0</span> con <span class="m">a,b,c\in\mathbb C</span>, <span class="m">a\ne0</span>:</p>
+<div class="M">z=\frac{-b\pm\delta}{2a},\qquad \delta^2=\Delta=b^2-4ac</div>
+<p>Con coefficienti reali le soluzioni non reali vengono in coppie coniugate. Un polinomio di grado <span class="m">n\ge1</span> ha esattamente <span class="m">n</span> radici in <span class="m">\mathbb C</span>, contate con molteplicità.</p></div>
+</div>
+</div></section>
+
+<section class="band" id="es1"><div class="wrap">
+<div class="ex"><h3>Esercizio 1 <small>formula risolutiva con Δ &lt; 0</small></h3>
+<div class="q M">z^2+2z+5=0</div>
+<ol class="steps">
+<li><h4>Strategia</h4>Secondo grado a coefficienti reali: formula risolutiva. L'unica differenza dal caso reale è che, se <span class="m">\Delta\lt0</span>, la sua radice quadrata esiste in <span class="m">\mathbb C</span>.</li>
+<li><h4>Svolgimento</h4><span class="m">\Delta=4-20=-16</span>, con radici quadrate <span class="m">\pm4i</span> (perché <span class="m">(4i)^2=-16</span>). Quindi <span class="m">z=\frac{-2\pm4i}2=-1\pm2i</span>. In alternativa: <span class="m">(z+1)^2+4=0\iff z+1=\pm2i</span>.</li>
+<li><h4>Verifica</h4><span class="m">(-1+2i)^2=-3-4i</span>, e <span class="m">(-3-4i)+(-2+4i)+5=0</span>. L'altra è la coniugata: coniugando l'equazione (coefficienti reali) si ottiene la stessa. Controllo rapido: somma <span class="m">-2=-\frac ba</span>, prodotto <span class="m">|z_1|^2=5=\frac ca</span>.<div class="res"><span class="m">z_{1,2}=-1\pm2i</span>, simmetriche rispetto all'asse reale, modulo <span class="m">\sqrt5</span>.</div></li>
+<li><h4>Piano di Gauss</h4>
+<div class="plot"><div class="fig" id="c1" data-plot='{"gauss":true,"x":[-3,2],"y":[-2.8,2.8],"circ":[2.2361],"pts":[{"x":-1,"y":2,"l":"z₁ = −1 + 2i"},{"x":-1,"y":-2,"l":"z₂ = −1 − 2i","dy":20}]}'><svg></svg></div></div>
+<p class="cap">Un'equazione di secondo grado a coefficienti reali ha sempre 2 soluzioni in ℂ: il segno di Δ dice solo se sono reali distinte, coincidenti o complesse coniugate.</p></li>
+</ol>
+<div class="bar"></div></div>
+</div></section>
+
+<section class="band" id="es2"><div class="wrap">
+<div class="ex"><h3>Esercizio 2 <small>coniugato e discussione per casi</small></h3>
+<div class="q M">z^2=\bar z</div>
+<ol class="steps">
+<li><h4>Strategia</h4><span class="m">\bar z</span> non è un polinomio in <span class="m">z</span>: niente formula risolutiva, e il teorema fondamentale non dice quante soluzioni ci sono. Si scrive <span class="m">z=x+iy</span> e si uguagliano parte reale e immaginaria.</li>
+<li><h4>Svolgimento</h4><span class="m">z^2=x^2-y^2+2ixy</span>, <span class="m">\bar z=x-iy</span>:
+<div class="M">\begin{cases}x^2-y^2=x\\ 2xy=-y\end{cases}\iff\begin{cases}x^2-y^2=x\\ y\,(2x+1)=0\end{cases}</div>
+Non si divide per <span class="m">y</span>: si perderebbero soluzioni. Caso <span class="m">y=0</span>: <span class="m">x^2=x</span>, quindi <span class="m">z=0</span> o <span class="m">z=1</span>. Caso <span class="m">x=-\frac12</span>: <span class="m">\frac14-y^2=-\frac12\iff y=\pm\frac{\sqrt3}2</span>.</li>
+<li><h4>Secondo metodo</h4>Moduli: <span class="m">|z|^2=|z|</span>, quindi <span class="m">|z|=0</span> oppure <span class="m">|z|=1</span>. Se <span class="m">|z|=1</span> allora <span class="m">\bar z=\frac1z</span> e l'equazione diventa <span class="m">z^3=1</span>: le tre radici cubiche dell'unità <span class="m">1,\ e^{i\frac{2\pi}3},\ e^{i\frac{4\pi}3}</span>. Stesse quattro soluzioni.<div class="res">Quattro soluzioni: <span class="m">z=0,\ z=1,\ z=-\frac12\pm\frac{\sqrt3}2i</span>. Le tre non nulle sono i vertici di un triangolo equilatero inscritto nella circonferenza unitaria.</div></li>
+<li><h4>Piano di Gauss</h4>
+<div class="plot"><div class="fig" id="c2" data-plot='{"gauss":true,"x":[-1.8,1.8],"y":[-1.4,1.4],"circ":[1],"poly":true,"pts":[{"x":1,"y":0,"l":"1","dy":-8},{"x":-0.5,"y":0.866,"l":"−½ + (√3/2)i"},{"x":-0.5,"y":-0.866,"l":"−½ − (√3/2)i","dy":20},{"x":0,"y":0,"l":"0","aux":true,"c":"var(--green)","dx":8,"dy":18}]}'><svg></svg></div></div>
+<p class="cap">Le soluzioni sono 4 anche se l'equazione sembra di secondo grado: con <span class="m">\bar z</span> il conteggio del teorema fondamentale non vale. Errore tipico: dividere per <span class="m">y</span> (o per <span class="m">z</span>) e perdere <span class="m">z=0</span> e <span class="m">z=1</span>.</p></li>
+</ol>
+<div class="bar"></div></div>
+</div></section>
+
+<section class="band" id="es3"><div class="wrap">
+<div class="ex"><h3>Esercizio 3 <small>radici n-esime e poligono regolare</small></h3>
+<div class="q M">z^3=8i</div>
+<ol class="steps">
+<li><h4>Strategia</h4>È del tipo <span class="m">z^n=w</span>: si scrive <span class="m">w</span> in forma esponenziale e si applica la formula delle radici. Il teorema fondamentale garantisce 3 soluzioni.</li>
+<li><h4>Forma esponenziale</h4><span class="m">8i</span> sta sul semiasse immaginario positivo: <span class="m">r=8</span>, <span class="m">\varphi=\frac\pi2</span>, cioè <span class="m">8i=8e^{i\frac\pi2}</span>.</li>
+<li><h4>Svolgimento</h4>Con <span class="m">z=\rho e^{i\theta}</span>: <span class="m">\rho^3e^{3i\theta}=8e^{i\frac\pi2}</span>, quindi <span class="m">\rho=2</span> (unico reale positivo) e <span class="m">\theta=\frac\pi6+\frac{2k\pi}3</span>. Per <span class="m">k=0,1,2</span>:
+<div class="M">z_0=2e^{i\frac\pi6}=\sqrt3+i,\qquad z_1=2e^{i\frac{5\pi}6}=-\sqrt3+i,\qquad z_2=2e^{i\frac{3\pi}2}=-2i</div>
+Da <span class="m">k=3</span> in poi gli argomenti si ripetono.</li>
+<li><h4>Verifica</h4><span class="m">(-2i)^3=-8i^3=8i</span> ✓. Inoltre la somma delle tre radici è <span class="m">0</span> (coefficiente di <span class="m">z^2</span> in <span class="m">z^3-8i</span>).<div class="res">Tre soluzioni sulla circonferenza di raggio 2, vertici di un triangolo equilatero (argomenti distanziati di <span class="m">\frac{2\pi}3</span>).</div></li>
+<li><h4>Piano di Gauss</h4>
+<div class="plot"><div class="fig" id="c3" data-plot='{"gauss":true,"x":[-3,3],"y":[-2.7,2.7],"circ":[2],"poly":true,"pts":[{"x":1.732,"y":1,"l":"z₀ = √3 + i"},{"x":-1.732,"y":1,"l":"z₁ = −√3 + i","dx":-8},{"x":0,"y":-2,"l":"z₂ = −2i","dy":20}]}'><svg></svg></div></div>
+<p class="cap">Basta trovare una radice: le altre si ottengono ruotandola di <span class="m">\frac{2\pi}n</span> attorno all'origine. Errore tipico: scrivere <span class="m">\rho=\sqrt[3]8</span> con tre valori, oppure fermarsi a <span class="m">k=0</span>.</p></li>
+</ol>
+<div class="bar"></div></div>
+</div></section>
+
+<section class="band" id="es4"><div class="wrap">
+<div class="ex"><h3>Esercizio 4 <small>coefficienti complessi</small></h3>
+<div class="q M">z^2-(3+2i)\,z+5+5i=0</div>
+<ol class="steps">
+<li><h4>Strategia</h4>La formula risolutiva vale ancora; la difficoltà è la radice quadrata di <span class="m">\Delta</span>, che ora è un complesso qualsiasi. Le soluzioni non saranno coniugate.</li>
+<li><h4>Discriminante</h4><span class="m">\Delta=(3+2i)^2-4(5+5i)=(5+12i)-20-20i=-15-8i</span>.</li>
+<li><h4>Radice quadrata in forma algebrica</h4>L'argomento di <span class="m">-15-8i</span> non è un angolo noto: si cerca <span class="m">\delta=a+ib</span> con <span class="m">\delta^2=\Delta</span>:
+<div class="M">a^2-b^2=-15,\qquad ab=-4,\qquad a^2+b^2=|\Delta|=\sqrt{225+64}=17</div>
+Sommando e sottraendo: <span class="m">a^2=1</span>, <span class="m">b^2=16</span>; poiché <span class="m">ab\lt0</span>, <span class="m">\delta=\pm(1-4i)</span>. Controllo: <span class="m">(1-4i)^2=-15-8i</span> ✓.</li>
+<li><h4>Soluzioni</h4><span class="m">z=\frac{(3+2i)\pm(1-4i)}2</span>, quindi <span class="m">z_1=2-i</span>, <span class="m">z_2=1+3i</span>.</li>
+<li><h4>Verifica</h4><span class="m">z_1+z_2=3+2i=-\frac ba</span>, <span class="m">z_1z_2=(2-i)(1+3i)=5+5i=\frac ca</span> ✓.<div class="res"><span class="m">z_1=2-i</span>, <span class="m">z_2=1+3i</span>: non coniugate, perché i coefficienti non sono reali.</div></li>
+<li><h4>Piano di Gauss</h4>
+<div class="plot"><div class="fig" id="c4" data-plot='{"gauss":true,"x":[-1.2,4.2],"y":[-1.8,3.8],"pts":[{"x":2,"y":-1,"l":"z₁ = 2 − i","dy":20},{"x":1,"y":3,"l":"z₂ = 1 + 3i"},{"x":3,"y":2,"l":"z₁ + z₂ = 3 + 2i","c":"var(--green)","aux":true}]}'><svg></svg></div></div>
+<p class="cap">Quando l'argomento di Δ non è un angolo noto, il sistema con l'equazione dei moduli è la via più rapida. Non serve scegliere il segno di δ: il ± della formula li considera entrambi.</p></li>
+</ol>
+<div class="bar"></div></div>
+</div></section>
+
+<section class="band" id="es5"><div class="wrap">
+<div class="ex"><h3>Esercizio 5 <small>biquadratica, quattro soluzioni</small></h3>
+<div class="q M">z^4-2z^2+4=0</div>
+<ol class="steps">
+<li><h4>Strategia</h4>Compaiono solo <span class="m">z^4</span> e <span class="m">z^2</span>: si pone <span class="m">w=z^2</span>, si risolve in <span class="m">w</span> e poi si estraggono le radici quadrate di ogni soluzione. Ci aspettiamo 4 soluzioni, a coppie coniugate.</li>
+<li><h4>Equazione in w</h4><span class="m">w^2-2w+4=0</span>, <span class="m">\Delta=-12</span>, <span class="m">\sqrt{-12}=\pm2\sqrt3\,i</span>, quindi <span class="m">w=1\pm\sqrt3\,i</span>.</li>
+<li><h4>Forma esponenziale</h4><span class="m">|1\pm\sqrt3 i|=2</span>, argomento <span class="m">\pm\frac\pi3</span>: <span class="m">w_1=2e^{i\frac\pi3}</span>, <span class="m">w_2=2e^{-i\frac\pi3}</span>.</li>
+<li><h4>Radici quadrate</h4><span class="m">z^2=2e^{i\frac\pi3}\Rightarrow z=\sqrt2\,e^{i(\frac\pi6+k\pi)}</span>; <span class="m">z^2=2e^{-i\frac\pi3}\Rightarrow z=\sqrt2\,e^{i(-\frac\pi6+k\pi)}</span>, con <span class="m">k=0,1</span>. In forma algebrica, ad esempio: <span class="m">\sqrt2\,e^{i\frac\pi6}=\frac{\sqrt6}2+\frac{\sqrt2}2i</span>; le altre cambiano solo i segni.</li>
+<li><h4>Verifica</h4><span class="m">z_1^2=\frac64-\frac24+2\cdot\frac{\sqrt6}2\cdot\frac{\sqrt2}2i=1+\sqrt3i=w_1</span> ✓, e <span class="m">w_1^2-2w_1+4=0</span> ✓. Le altre seguono per simmetria.<div class="res"><span class="m">z=\pm\frac{\sqrt6}2\pm\frac{\sqrt2}2i</span> (tutte e quattro le combinazioni di segni), cioè <span class="m">\sqrt2\,e^{i\theta}</span> con <span class="m">\theta\in\{\frac\pi6,\frac{5\pi}6,\frac{7\pi}6,\frac{11\pi}6\}</span>: vertici di un rettangolo (non di un quadrato).</div></li>
+<li><h4>Piano di Gauss</h4>
+<div class="plot"><div class="fig" id="c5" data-plot='{"gauss":true,"x":[-2.2,2.2],"y":[-2,2],"circ":[1.4142,2],"poly":true,"pts":[{"x":1.2247,"y":0.7071,"l":"z₁"},{"x":-1.2247,"y":0.7071,"l":"z₂","dx":-8},{"x":-1.2247,"y":-0.7071,"l":"z₃","dx":-8,"dy":20},{"x":1.2247,"y":-0.7071,"l":"z₄","dy":20},{"x":1,"y":1.7321,"l":"w₁","c":"var(--red)","aux":true},{"x":1,"y":-1.7321,"l":"w₂","c":"var(--red)","aux":true,"dy":20}]}'><svg></svg></div></div>
+<p class="cap">In rosso le soluzioni <span class="m">w_{1,2}</span> dell'equazione ausiliaria: ogni <span class="m">z</span> ha argomento metà di quello del suo <span class="m">w</span> (a meno di <span class="m">\pi</span>) e modulo <span class="m">\sqrt2=\sqrt{|w|}</span>. Errore tipico: fermarsi a <span class="m">w=1\pm\sqrt3i</span> (sono i valori di <span class="m">z^2</span>, non di <span class="m">z</span>), oppure prendere una sola radice per ciascun <span class="m">w</span>.</p></li>
+</ol>
+<div class="bar"></div></div>
+<footer><p>Analisi Matematica 1 · tutorato · Università Roma Tre. Versione PDF: <a href="../../materiali/equazioni-complesse.pdf">equazioni-complesse.pdf</a>.</p></footer>
+</div></section>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="../../assets/site.js"></script>
+</body>
+</html>
