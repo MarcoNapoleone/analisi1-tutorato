@@ -41,9 +41,9 @@ footer{color:var(--mute);font-size:14px}
 const LEZIONI=[
   {data:'2026-12-01',tipo:'Lezione interattiva',titolo:'Limiti con gli sviluppi di Taylor',href:'lezioni/limiti-taylor/',desc:'o piccolo e O grande, sviluppi in un punto a ≠ 0, limiti all\'infinito e i "mostri" da esame.'},
   {data:'2026-11-27',tipo:'Esercizi svolti',titolo:'Limiti con Taylor: esercizi svolti',href:'lezioni/esercizi-taylor/',desc:'Quattro limiti risolti passo per passo, con i fondamenti teorici del metodo e un esercizio con parametro.'},
-  {data:'2026-11-03',tipo:'PDF',titolo:'Equazioni nei numeri complessi',href:'materiali/equazioni-complesse.pdf',desc:'Richiami su forma algebrica, trigonometrica ed esponenziale e 5 esercizi di difficoltà crescente.'},
-  {data:'2026-10-23',tipo:'PDF',titolo:'Studi di funzione',href:'materiali/studi-di-funzione.pdf',desc:'Lo schema completo in 9 passi e 5 studi di funzione svolti, di difficoltà crescente.'},
-  {data:'2026-10-07',tipo:'Test interattivo',titolo:'Test di autovalutazione',href:'test-autovalutazione/',desc:'20 domande sui prerequisiti con correzione immediata, soluzioni e cosa ripassare. Anche in PDF.'}
+  {data:'2026-11-03',tipo:'Esercizi svolti',titolo:'Equazioni nei numeri complessi',href:'esercizi/numeri-complessi/',desc:'Richiami e 5 equazioni di difficoltà crescente, con le soluzioni nel piano di Gauss. Anche in PDF.'},
+  {data:'2026-10-23',tipo:'Esercizi svolti',titolo:'Studi di funzione',href:'esercizi/studi-di-funzione/',desc:'Lo schema in 9 passi e 5 studi di funzione svolti, con grafici interattivi. Anche in PDF.'},
+  {data:'2026-10-07',tipo:'Test interattivo',titolo:'Test di autovalutazione',href:'test-autovalutazione/',desc:'20 domande sui prerequisiti con correzione immediata, soluzioni, risultati della classe e cosa ripassare. Anche in PDF.'}
 ];
 const fmt=d=>new Date(d+'T12:00').toLocaleDateString('it-IT',{day:'numeric',month:'short',year:'numeric'});
 const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
