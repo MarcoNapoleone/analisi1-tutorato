@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Analisi 1 · Tutorato</title>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=IBM+Plex+Sans:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1b2421);--alt:light-dark(#f3f6fb,#212c28);--ink:light-dark(#141a2b,#eef1ea);--mute:light-dark(#566079,#a9b6ae);--line:light-dark(#d9dfea,#3a4943);--blue:light-dark(#1f45c8,#8fb4ff)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Atkinson Hyperlegible",system-ui,sans-serif}
+.band{padding:clamp(28px,5vw,64px) max(5vw,16px)}
+.wrap{max-width:960px;margin:0 auto}
+h1,h2{font-family:"IBM Plex Sans",system-ui,sans-serif;letter-spacing:-.02em;line-height:1.1;margin:0 0 .4em}
+h1{font-size:clamp(34px,5vw,48px)}
+h2{font-size:24px}
+.lede{color:var(--mute);font-size:19px;max-width:60ch}
+.list{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+.list li{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.list time{font-family:"IBM Plex Sans";font-weight:600;color:var(--mute);white-space:nowrap}
+.list a{color:var(--ink);font-weight:700;font-size:19px;text-decoration-color:var(--blue);text-underline-offset:3px}
+.list p{margin:2px 0 0;color:var(--mute)}
+.alt{background:var(--alt)}
+footer{color:var(--mute);font-size:14px}
+@media(max-width:560px){.list li{grid-template-columns:minmax(0,1fr);gap:2px}}
+</style>
+</head>
+<body>
+<section class="band"><div class="wrap">
+<h1>Analisi 1 · Tutorato</h1>
+<p class="lede">Materiali delle esercitazioni: lezioni interattive, esercizi svolti passo per passo ed esercizi per casa.</p>
+</div></section>
+<section class="band alt"><div class="wrap">
+<h2>Lezioni</h2>
+<ol class="list" id="list"></ol>
+</div></section>
+<section class="band"><div class="wrap"><footer>Ingegneria · Università Roma Tre · tutor: Marco Napoleone</footer></div></section>
+<script>
+{
+const LEZIONI=[
+  {data:'2026-12-01',titolo:'Limiti con gli sviluppi di Taylor',href:'lezioni/limiti-taylor/',desc:'o piccolo e O grande, sviluppi in un punto a ≠ 0, limiti all\'infinito e i "mostri" da esame.'}
+];
+const fmt=d=>new Date(d+'T12:00').toLocaleDateString('it-IT',{day:'numeric',month:'short',year:'numeric'});
+const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.getElementById('list').innerHTML=LEZIONI.map(l=>`<li><time datetime="${l.data}">${fmt(l.data)}</time><div><a href="${l.href}">${esc(l.titolo)}</a><p>${esc(l.desc)}</p></div></li>`).join('');
+}
+</script>
+</body>
+</html>
